@@ -27,7 +27,7 @@ dataframe_length = len(coffee_df)
 countries = coffee_df.country.unique()
 country_length = len(countries)
 unique_coffees = len(coffee_df.coffee_type.unique())
-todays_date = coffee_df.loc[coffee_df[-1], 'date']
+todays_date = coffee_df.loc[coffee_df[-1], 'Date']
 formatted_date = todays_date.strftime("%d %b %Y")
 
 #average price by country
