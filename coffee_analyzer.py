@@ -28,7 +28,7 @@ countries = coffee_df.country.unique()
 country_length = len(countries)
 unique_coffees = len(coffee_df.coffee_type.unique())
 todays_date = coffee_df['Date'].iloc[-1]
-date_obj = dt.strptime(date_str, '%Y-%m-%d')
+date_obj = dt.strptime(todays_date, '%Y-%m-%d')
 # Format datetime object to 'dd-mmm-yyyy' format
 formatted_date = date_obj.strftime('%d-%b-%Y')
 
