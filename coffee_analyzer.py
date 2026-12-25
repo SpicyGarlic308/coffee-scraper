@@ -28,9 +28,6 @@ countries = coffee_df.country.unique()
 country_length = len(countries)
 unique_coffees = len(coffee_df.coffee_type.unique())
 todays_date = coffee_df['Date'].iloc[-1]
-date_obj = dt.strptime(todays_date, '%Y-%m-%d')
-# Format datetime object to 'dd-mmm-yyyy' format
-formatted_date = date_obj.strftime('%d-%b-%Y')
 
 #average price by country
 date_df, country_list, average_price = [],[],[]
@@ -53,7 +50,7 @@ average_df = pd.DataFrame({'Date' : date_df,
 # Lots of talking and display the data
 ######################################
 st.title('Welcome to my coffee tracker!')
-st.caption(f"Last updated: {formatted_date}")
+st.caption(f"Last updated: {todays_date}")
 
 st.write(
     """Hello, and welcome to my coffee tracker! This is a project that I began in 2024 because I was curious how changes in 
